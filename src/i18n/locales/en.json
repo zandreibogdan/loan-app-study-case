@@ -1,0 +1,419 @@
+{
+  "common": {
+    "brandName": "LoanSmart",
+    "continue": "Continue",
+    "back": "Back",
+    "submit": "Submit",
+    "loading": "Loading…",
+    "error": "Something went wrong",
+    "errorGeneric": "Something went wrong. Please try again.",
+    "tryAgain": "Try again",
+    "cancel": "Cancel",
+    "change": "Change",
+    "getStarted": "Get started",
+    "none": "None",
+    "selectPlaceholder": "Select…",
+    "toMyPages": "Go to My pages",
+    "toHome": "Go to home page"
+  },
+  "a11y": {
+    "skipToContent": "Skip to content",
+    "brandHome": "LoanSmart – to the home page",
+    "mainNavigation": "Main navigation",
+    "applicationSteps": "Application steps",
+    "stepDone": "– done",
+    "stepCurrent": "– current step",
+    "close": "Close",
+    "loadingOffers": "Loading offers",
+    "bankIdQrCode": "Simulated BankID QR code"
+  },
+  "nav": {
+    "home": "Home",
+    "myPages": "My pages",
+    "applyNow": "Apply now",
+    "language": "Language"
+  },
+  "footer": {
+    "disclaimerLabel": "Please note:",
+    "disclaimer": "LoanSmart is a fictional example built as an architecture case study. It is not a real financial service, provides no financial advice, and performs no real credit checks or BankID signing. All lenders and offers are fictitious.",
+    "meta": "© {year} LoanSmart (demo)"
+  },
+  "finance": {
+    "lender": "Lender",
+    "amount": "Amount",
+    "monthlyCost": "Monthly cost",
+    "totalCost": "Total cost",
+    "totalInterest": "Of which interest",
+    "effectiveRate": "Effective interest rate",
+    "nominalRate": "Nominal interest rate",
+    "term": "Repayment period",
+    "purpose": "Purpose",
+    "income": "Monthly income",
+    "employment": "Employment status",
+    "housing": "Housing",
+    "existingDebt": "Existing debt",
+    "year": "{count} year",
+    "years": "{count} years"
+  },
+  "landing": {
+    "hero": {
+      "title": "Compare loans — simple, clear and hassle-free",
+      "lead": "LoanSmart helps you compare loan offers from several lenders with a single application. See the monthly cost, effective interest rate and total cost — side by side.",
+      "startApplication": "Start your application"
+    },
+    "how": {
+      "title": "How it works",
+      "steps": {
+        "apply": {
+          "title": "Apply in minutes",
+          "text": "Fill in a simple application with the amount, term and your details."
+        },
+        "compare": {
+          "title": "Compare offers",
+          "text": "We gather offers from several lenders so you can compare them."
+        },
+        "sign": {
+          "title": "Choose and sign",
+          "text": "Pick the best offer and sign — all in one place."
+        }
+      }
+    },
+    "benefits": {
+      "title": "Benefits",
+      "oneApplication": {
+        "title": "One application — several answers",
+        "text": "No need to apply to each lender. One credit check is enough."
+      },
+      "clearRate": {
+        "title": "Clear effective interest rate",
+        "text": "We show the effective interest rate so you can compare fairly."
+      },
+      "noHiddenFees": {
+        "title": "No hidden fees",
+        "text": "Setup and invoice fees are shown clearly for every loan."
+      },
+      "youDecide": {
+        "title": "You decide",
+        "text": "No obligation — you choose whether and when to proceed."
+      }
+    },
+    "trust": {
+      "title": "Safety and responsibility",
+      "body": "Borrowing money has a cost. We want you to make a well-informed decision, so we always show the effective interest rate and the total cost before you choose. Never borrow more than you can afford to repay.",
+      "note": "This is a fictional example built as a frontend architecture case study. No real lenders, credit checks or BankID signing are involved."
+    }
+  },
+  "calculator": {
+    "title": "Calculate your loan",
+    "disclaimer": "Indicative calculation using an example rate of {rate}. Your actual offer may differ.",
+    "amount": "Loan amount",
+    "term": "Repayment period"
+  },
+  "loanApplication": {
+    "title": "Apply for a loan",
+    "fillSample": "Fill in sample data",
+    "errorSummaryTitle": "Please check the following before continuing",
+    "steps": {
+      "loan": "Loan",
+      "financial": "Finances",
+      "contact": "Contact",
+      "consent": "Consent",
+      "review": "Review"
+    },
+    "submit": {
+      "button": "Submit application",
+      "incomplete": "Please fill in all required fields before submitting."
+    },
+    "amount": {
+      "label": "How much would you like to borrow?",
+      "hint": "Between {min} and {max}",
+      "error": {
+        "required": "Enter the loan amount you want",
+        "min": "The minimum amount is {min} kr",
+        "max": "The maximum amount is {max} kr"
+      }
+    },
+    "duration": {
+      "label": "Repayment period",
+      "error": {
+        "required": "Enter a repayment period",
+        "min": "The minimum term is {min} years",
+        "max": "The maximum term is {max} years"
+      }
+    },
+    "purpose": {
+      "label": "What will the loan be used for?",
+      "error": {
+        "required": "Choose a purpose for the loan"
+      }
+    },
+    "employment": {
+      "label": "Employment status",
+      "error": {
+        "required": "Choose your employment status"
+      }
+    },
+    "income": {
+      "label": "Monthly income before tax",
+      "hint": "Your gross monthly income",
+      "error": {
+        "required": "Enter your monthly income",
+        "min": "Your monthly income must be at least {min} kr to qualify"
+      }
+    },
+    "housing": {
+      "label": "Housing situation",
+      "error": {
+        "required": "Choose your housing situation"
+      }
+    },
+    "existingDebt": {
+      "label": "Existing loans and debt",
+      "hint": "Enter 0 if you have none",
+      "error": {
+        "required": "Enter your existing debt (0 if none)",
+        "min": "Debt cannot be negative"
+      }
+    },
+    "firstName": {
+      "label": "First name",
+      "error": {
+        "required": "Enter your first name"
+      }
+    },
+    "lastName": {
+      "label": "Last name",
+      "error": {
+        "required": "Enter your last name"
+      }
+    },
+    "email": {
+      "label": "Email address",
+      "error": {
+        "required": "Enter your email address",
+        "invalid": "Enter a valid email address"
+      }
+    },
+    "phone": {
+      "label": "Phone number",
+      "hint": "Format: 07XXXXXXXX",
+      "error": {
+        "required": "Enter your phone number",
+        "invalid": "Enter a valid phone number"
+      }
+    },
+    "age": {
+      "label": "Age",
+      "error": {
+        "required": "Enter your age",
+        "min": "You must be at least {min} years old",
+        "max": "Enter a valid age"
+      }
+    },
+    "consent": {
+      "warningTitle": "Important information before you apply",
+      "warningText": "Taking out a loan has a cost. If you can't repay on time, it may lead to payment defaults and increased costs. A credit check is carried out as part of the application. This is a fictional example — no real credit check is performed.",
+      "creditCheck": {
+        "label": "I agree that a credit check may be carried out as part of my application.",
+        "error": "You must approve a credit check"
+      },
+      "terms": {
+        "label": "I have read and accept the terms and the processing of my personal data.",
+        "error": "You must accept the terms"
+      }
+    },
+    "review": {
+      "sections": {
+        "loan": "About the loan",
+        "financial": "Finances",
+        "contact": "Contact details"
+      },
+      "labels": {
+        "amount": "Amount",
+        "term": "Repayment period",
+        "purpose": "Purpose",
+        "employment": "Employment status",
+        "income": "Monthly income",
+        "housing": "Housing",
+        "existingDebt": "Existing debt",
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "age": "Age"
+      },
+      "empty": "–"
+    }
+  },
+  "dashboard": {
+    "title": "My pages",
+    "empty": {
+      "title": "You have no application in progress",
+      "body": "Start an application to compare loan offers from our fictional lenders.",
+      "action": "Start application"
+    },
+    "statusTitle": "Status",
+    "nextStepTitle": "Next step",
+    "processing": "We're gathering offers from the lenders…",
+    "errorTitle": "Something went wrong",
+    "rejected": {
+      "title": "No offers right now",
+      "body": "Unfortunately, none of our fictional lenders could make an offer based on your details. You can adjust the amount or term and try again."
+    },
+    "ready": {
+      "summary": "You have {count} offers to compare. Lowest monthly cost from {amount}.",
+      "action": "Compare offers"
+    },
+    "selected": {
+      "body": "You've selected an offer. The next step is to sign with BankID.",
+      "action": "Continue to signing"
+    },
+    "signed": {
+      "body": "Your application is signed and complete.",
+      "action": "View confirmation"
+    },
+    "timeline": {
+      "submitted": "Application submitted",
+      "processing": "Processing with lenders",
+      "offers": "Offers received",
+      "selected": "Offer selected",
+      "signed": "Signed and complete",
+      "state": {
+        "done": "Done",
+        "active": "In progress",
+        "upcoming": "Waiting"
+      }
+    }
+  },
+  "offers": {
+    "title": "Compare offers",
+    "intro": "Compare loans side by side. The {term} includes fees and gives the fairest comparison between lenders.",
+    "introTerm": "effective interest rate",
+    "empty": {
+      "title": "No offers to show",
+      "body": "There are no offers to compare yet."
+    },
+    "count": "Showing {visible} of {total} offers",
+    "noMatch": {
+      "title": "No matches",
+      "body": "No offers match your filters. Try removing the no-fee filter."
+    },
+    "sortLabel": "Sort by",
+    "sortBy": {
+      "monthlyCost": "Monthly cost",
+      "effectiveRate": "Effective interest rate",
+      "totalCost": "Total cost",
+      "durationYears": "Repayment period"
+    },
+    "filterNoFees": "Show only offers without fees",
+    "card": {
+      "recommended": "Recommended",
+      "setupFee": "Setup fee:",
+      "invoiceFee": "Invoice fee:",
+      "perMonth": "{amount}/mo",
+      "selected": "Selected",
+      "select": "Select this offer"
+    },
+    "error": {
+      "loadFailed": "Could not load offers.",
+      "selectFailed": "Could not select the offer.",
+      "noneSelected": "No offer selected."
+    }
+  },
+  "bankid": {
+    "signing": {
+      "title": "Sign with BankID"
+    },
+    "noOffer": {
+      "title": "No offer selected",
+      "body": "Select an offer before signing.",
+      "action": "Go to offers"
+    },
+    "cardTitle": "Signing",
+    "intro": "Sign your loan agreement with {lender}.",
+    "instructions": {
+      "desktopLabel": "On your computer:",
+      "desktop": "Open the BankID app on your phone and scan the QR code.",
+      "mobileLabel": "On your phone:",
+      "mobile": "Tap the button to open the BankID app."
+    },
+    "scenarioNote": "This is a simulated signing. Choose a scenario to test the flow:",
+    "scenario": {
+      "success": "Start (success)",
+      "timeout": "Simulate timeout",
+      "error": "Simulate error"
+    },
+    "waiting": "Waiting for signing in the BankID app…",
+    "cancel": "Cancel",
+    "complete": {
+      "title": "Signing complete",
+      "body": "Redirecting you to the confirmation…"
+    },
+    "timeout": {
+      "title": "Signing took too long",
+      "body": "We didn't get a response from BankID in time. Please try again."
+    },
+    "failed": {
+      "title": "Signing failed",
+      "body": "Something went wrong during signing. Please try again."
+    },
+    "summaryTitle": "Your choice"
+  },
+  "confirmation": {
+    "title": "Thank you! Your application is complete",
+    "guard": {
+      "title": "No signed application",
+      "body": "There is no completed signing to show."
+    },
+    "signedWith": "You've signed your loan agreement with {lender}.",
+    "signedBadge": "Signed",
+    "summaryTitle": "Loan summary",
+    "nextSteps": {
+      "title": "Next steps",
+      "step1": "The lender reviews and confirms the agreement (usually within 1–2 business days).",
+      "step2": "The money is paid out to your account.",
+      "step3": "Your first invoice is sent ahead of the first payment."
+    },
+    "reminder": {
+      "title": "Reminder",
+      "body": "This is a fictional example. No real agreement has been made, no money is paid out, and no real BankID signing has taken place."
+    },
+    "restart": "Restart the demo"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The page you're looking for doesn't exist or has been moved."
+  },
+  "enums": {
+    "loanPurpose": {
+      "consolidate": "Consolidate loans and credit",
+      "home_improvement": "Home improvement",
+      "vehicle": "Vehicle",
+      "travel": "Travel",
+      "education": "Education",
+      "other": "Other"
+    },
+    "employmentStatus": {
+      "permanent": "Permanent employment",
+      "temporary": "Temporary employment",
+      "self_employed": "Self-employed",
+      "student": "Student",
+      "retired": "Retired",
+      "unemployed": "Seeking employment"
+    },
+    "housingType": {
+      "own_house": "House / terraced house",
+      "own_apartment": "Owned apartment",
+      "rental": "Rental",
+      "living_with_others": "Living with others"
+    },
+    "applicationStatus": {
+      "draft": "Draft",
+      "submitted": "Submitted",
+      "processing": "Processing",
+      "offers_ready": "Offers ready",
+      "offer_selected": "Offer selected",
+      "signed": "Signed",
+      "rejected": "Declined"
+    }
+  }
+}

@@ -1,0 +1,419 @@
+{
+  "common": {
+    "brandName": "LånSmart",
+    "continue": "Nästa",
+    "back": "Tillbaka",
+    "submit": "Skicka",
+    "loading": "Laddar…",
+    "error": "Något gick fel",
+    "errorGeneric": "Något gick fel. Försök igen.",
+    "tryAgain": "Försök igen",
+    "cancel": "Avbryt",
+    "change": "Ändra",
+    "getStarted": "Kom igång",
+    "none": "Ingen",
+    "selectPlaceholder": "Välj…",
+    "toMyPages": "Till Mina sidor",
+    "toHome": "Till startsidan"
+  },
+  "a11y": {
+    "skipToContent": "Hoppa till innehåll",
+    "brandHome": "LånSmart – till startsidan",
+    "mainNavigation": "Huvudnavigation",
+    "applicationSteps": "Ansökningssteg",
+    "stepDone": "– klart",
+    "stepCurrent": "– aktuellt steg",
+    "close": "Stäng",
+    "loadingOffers": "Laddar erbjudanden",
+    "bankIdQrCode": "Simulerad QR-kod för BankID"
+  },
+  "nav": {
+    "home": "Hem",
+    "myPages": "Mina sidor",
+    "applyNow": "Ansök nu",
+    "language": "Språk"
+  },
+  "footer": {
+    "disclaimerLabel": "Observera:",
+    "disclaimer": "LånSmart är ett fiktivt exempel byggt som ett arkitekturcase. Det är ingen riktig finansiell tjänst, ger inget finansiell råd och utför inga riktiga kreditprövningar eller BankID-signering. Alla långivare och erbjudanden är fiktiva.",
+    "meta": "© {year} LånSmart (demo)"
+  },
+  "finance": {
+    "lender": "Långivare",
+    "amount": "Belopp",
+    "monthlyCost": "Månadskostnad",
+    "totalCost": "Total kostnad",
+    "totalInterest": "Varav ränta",
+    "effectiveRate": "Effektiv ränta",
+    "nominalRate": "Nominell ränta",
+    "term": "Löptid",
+    "purpose": "Syfte",
+    "income": "Månadsinkomst",
+    "employment": "Sysselsättning",
+    "housing": "Boende",
+    "existingDebt": "Befintliga skulder",
+    "year": "{count} år",
+    "years": "{count} år"
+  },
+  "landing": {
+    "hero": {
+      "title": "Jämför lån — enkelt, tydligt och smidigt",
+      "lead": "LånSmart hjälper dig jämföra låneerbjudanden från flera långivare med en enda ansökan. Se månadskostnad, effektiv ränta och total kostnad — sida vid sida.",
+      "startApplication": "Starta din ansökan"
+    },
+    "how": {
+      "title": "Så fungerar det",
+      "steps": {
+        "apply": {
+          "title": "Ansök på några minuter",
+          "text": "Fyll i en enkel ansökan med belopp, löptid och dina uppgifter."
+        },
+        "compare": {
+          "title": "Jämför erbjudanden",
+          "text": "Vi samlar erbjudanden från flera långivare så du kan jämföra dem."
+        },
+        "sign": {
+          "title": "Välj och signera",
+          "text": "Välj det bästa erbjudandet och signera — allt på ett ställe."
+        }
+      }
+    },
+    "benefits": {
+      "title": "Fördelar",
+      "oneApplication": {
+        "title": "En ansökan — flera svar",
+        "text": "Behöver inte ansöka hos varje långivare. En kreditprövning räcker."
+      },
+      "clearRate": {
+        "title": "Tydlig effektiv ränta",
+        "text": "Vi visar den effektiva räntan så du kan jämföra rättvist."
+      },
+      "noHiddenFees": {
+        "title": "Inga dolda avgifter",
+        "text": "Uppläggnings- och aviavgifter visas tydligt för varje lån."
+      },
+      "youDecide": {
+        "title": "Du bestämmer",
+        "text": "Ingen förpliktelse — du väljer om och när du vill gå vidare."
+      }
+    },
+    "trust": {
+      "title": "Säkerhet och ansvar",
+      "body": "Att låna pengar kostar. Vi vill att du fattar ett välgrundat beslut, så vi visar alltid effektiv ränta och total kostnad innan du väljer. Låna aldrig mer än du kan återbetala.",
+      "note": "Detta är ett fiktivt exempel byggt som ett frontend-arkitekturcase. Inga riktiga långivare, kreditprövningar eller BankID-signering är inblandade."
+    }
+  },
+  "calculator": {
+    "title": "Beräkna ditt lån",
+    "disclaimer": "Indikativ beräkning med en exemp Ränta på {rate}. Din faktiska ränta kan variera.",
+    "amount": "Lånebelopp",
+    "term": "Återbetalningstid"
+  },
+  "loanApplication": {
+    "title": "Ansök om lån",
+    "fillSample": "Fyll i exempeldata",
+    "errorSummaryTitle": "Kontrollera följande innan du fortsätter",
+    "steps": {
+      "loan": "Lån",
+      "financial": "Ekonomi",
+      "contact": "Kontakt",
+      "consent": "Samtycke",
+      "review": "Granska"
+    },
+    "submit": {
+      "button": "Skicka in ansökan",
+      "incomplete": "Fyll i alla obligatoriska fält innan du skickar in."
+    },
+    "amount": {
+      "label": "Hur mycket vill du låna?",
+      "hint": "Mellan {min} och {max}",
+      "error": {
+        "required": "Ange önskat lånebelopp",
+        "min": "Lägsta belopp är {min} kr",
+        "max": "Högsta belopp är {max} kr"
+      }
+    },
+    "duration": {
+      "label": "Återbetalningstid",
+      "error": {
+        "required": "Ange en återbetalningstid",
+        "min": "Kortaste löptid är {min} år",
+        "max": "Längsta löptid är {max} år"
+      }
+    },
+    "purpose": {
+      "label": "Vad ska lånet användas till?",
+      "error": {
+        "required": "Välj ett syfte för lånet"
+      }
+    },
+    "employment": {
+      "label": "Sysselsättning",
+      "error": {
+        "required": "Välj din sysselsättning"
+      }
+    },
+    "income": {
+      "label": "Månadsinkomst före skatt",
+      "hint": "Din bruttoinkomst per månad",
+      "error": {
+        "required": "Ange din månadsinkomst",
+        "min": "Din månadsinkomst måste vara minst {min} kr för att kvalificera dig"
+      }
+    },
+    "housing": {
+      "label": "Boendeform",
+      "error": {
+        "required": "Välj din boendeform"
+      }
+    },
+    "existingDebt": {
+      "label": "Befintliga lån och skulder",
+      "hint": "Ange 0 om du inte har några",
+      "error": {
+        "required": "Ange dina befintliga skulder (0 om inga)",
+        "min": "Skulder kan inte vara negativa"
+      }
+    },
+    "firstName": {
+      "label": "Förnamn",
+      "error": {
+        "required": "Ange ditt förnamn"
+      }
+    },
+    "lastName": {
+      "label": "Efternamn",
+      "error": {
+        "required": "Ange ditt efternamn"
+      }
+    },
+    "email": {
+      "label": "E-postadress",
+      "error": {
+        "required": "Ange din e-postadress",
+        "invalid": "Ange en giltig e-postadress"
+      }
+    },
+    "phone": {
+      "label": "Telefonnummer",
+      "hint": "Format: 07XXXXXXXX",
+      "error": {
+        "required": "Ange ditt telefonnummer",
+        "invalid": "Ange ett giltigt telefonnummer"
+      }
+    },
+    "age": {
+      "label": "Ålder",
+      "error": {
+        "required": "Ange din ålder",
+        "min": "Du måste vara minst {min} år gammal",
+        "max": "Ange en giltig ålder"
+      }
+    },
+    "consent": {
+      "warningTitle": "Viktig information innan du ansöker",
+      "warningText": "Att ta ett lån kostar pengar. Om du inte kan återbetala i tid kan det leda till betalningsanmärkningar och ökade kostnader. En kreditprövning görs som en del av ansökan. Detta är ett fiktivt exempel — ingen riktig kreditprövning utförs.",
+      "creditCheck": {
+        "label": "Jag godkänner att en kreditprövning får göras som en del av min ansökan.",
+        "error": "Du måste godkänna en kreditprövning"
+      },
+      "terms": {
+        "label": "Jag har läst och accepterar villkoren och behandlingen av mina personuppgifter.",
+        "error": "Du måste acceptera villkoren"
+      }
+    },
+    "review": {
+      "sections": {
+        "loan": "Om lånet",
+        "financial": "Ekonomi",
+        "contact": "Kontaktuppgifter"
+      },
+      "labels": {
+        "amount": "Belopp",
+        "term": "Återbetalningstid",
+        "purpose": "Syfte",
+        "employment": "Sysselsättning",
+        "income": "Månadsinkomst",
+        "housing": "Boende",
+        "existingDebt": "Befintliga skulder",
+        "name": "Namn",
+        "email": "E-post",
+        "phone": "Telefon",
+        "age": "Ålder"
+      },
+      "empty": "–"
+    }
+  },
+  "dashboard": {
+    "title": "Mina sidor",
+    "empty": {
+      "title": "Du har ingen pågående ansökan",
+      "body": "Starta en ansökan för att jämföra låneerbjudanden från våra fiktiva långivare.",
+      "action": "Starta ansökan"
+    },
+    "statusTitle": "Status",
+    "nextStepTitle": "Nästa steg",
+    "processing": "Vi samlar erbjudanden från långivarna…",
+    "errorTitle": "Något gick fel",
+    "rejected": {
+      "title": "Inga erbjudanden just nu",
+      "body": "Tyvärr kunde ingen av våra fiktiva långivare ge ett erbjudande baserat på dina uppgifter. Du kan justera belopp eller löptid och försöka igen."
+    },
+    "ready": {
+      "summary": "Du har {count} erbjudanden att jämföra. Lägsta månadskostnad från {amount}.",
+      "action": "Jämför erbjudanden"
+    },
+    "selected": {
+      "body": "Du har valt ett erbjudande. Nästa steg är att signera med BankID.",
+      "action": "Fortsätt till signering"
+    },
+    "signed": {
+      "body": "Din ansökan är signerad och klar.",
+      "action": "Visa bekräftelse"
+    },
+    "timeline": {
+      "submitted": "Ansökan skickad",
+      "processing": "Behandlas hos långivare",
+      "offers": "Erbjudanden mottagna",
+      "selected": "Erbjudande valt",
+      "signed": "Signerad och klar",
+      "state": {
+        "done": "Klart",
+        "active": "Pågår",
+        "upcoming": "Väntar"
+      }
+    }
+  },
+  "offers": {
+    "title": "Jämför erbjudanden",
+    "intro": "Jämför lånen sida vid sida. Den {term} inkluderar avgifter och ger den mest rättvisa jämförelsen mellan långivare.",
+    "introTerm": "effektiva räntan",
+    "empty": {
+      "title": "Inga erbjudanden att visa",
+      "body": "Det finns inga erbjudanden att jämföra ännu."
+    },
+    "count": "Visar {visible} av {total} erbjudanden",
+    "noMatch": {
+      "title": "Inga träffar",
+      "body": "Inga erbjudanden matchar dina filter. Prova att ta bort avgiftsfiltret."
+    },
+    "sortLabel": "Sortera efter",
+    "sortBy": {
+      "monthlyCost": "Månadskostnad",
+      "effectiveRate": "Effektiv ränta",
+      "totalCost": "Total kostnad",
+      "durationYears": "Återbetalningstid"
+    },
+    "filterNoFees": "Visa endast erbjudanden utan avgifter",
+    "card": {
+      "recommended": "Rekommenderas",
+      "setupFee": "Uppläggningsavgift:",
+      "invoiceFee": "Aviavgift:",
+      "perMonth": "{amount}/mån",
+      "selected": "Valt",
+      "select": "Välj detta erbjudande"
+    },
+    "error": {
+      "loadFailed": "Kunde inte hämta erbjudanden.",
+      "selectFailed": "Kunde inte välja erbjudandet.",
+      "noneSelected": "Inget erbjudande valt."
+    }
+  },
+  "bankid": {
+    "signing": {
+      "title": "Signera med BankID"
+    },
+    "noOffer": {
+      "title": "Inget erbjudande valt",
+      "body": "Välj ett erbjudande innan du signerar.",
+      "action": "Till erbjudanden"
+    },
+    "cardTitle": "Signering",
+    "intro": "Signera ditt låneavtal med {lender}.",
+    "instructions": {
+      "desktopLabel": "På datorn:",
+      "desktop": "Öppna BankID-appen i telefonen och skanna QR-koden.",
+      "mobileLabel": "På mobilen:",
+      "mobile": "Tryck på knappen för att öppna BankID-appen."
+    },
+    "scenarioNote": "Detta är en simulerad signering. Välj ett scenario för att testa flödet:",
+    "scenario": {
+      "success": "Starta (lyckas)",
+      "timeout": "Simulera timeout",
+      "error": "Simulera fel"
+    },
+    "waiting": "Väntar på signering i BankID-appen…",
+    "cancel": "Avbryt",
+    "complete": {
+      "title": "Signering klar",
+      "body": "Du omdirigeras till bekräftelsen…"
+    },
+    "timeout": {
+      "title": "Signeringen tog för lång tid",
+      "body": "Vi fick inget svar från BankID i tid. Försök igen."
+    },
+    "failed": {
+      "title": "Signeringen misslyckades",
+      "body": "Något gick fel under signeringen. Försök igen."
+    },
+    "summaryTitle": "Ditt val"
+  },
+  "confirmation": {
+    "title": "Tack! Din ansökan är klar",
+    "guard": {
+      "title": "Ingen signerad ansökan",
+      "body": "Det finns ingen färdig signering att visa."
+    },
+    "signedWith": "Du har signerat ditt låneavtal med {lender}.",
+    "signedBadge": "Signerad",
+    "summaryTitle": "Sammanfattning av lånet",
+    "nextSteps": {
+      "title": "Nästa steg",
+      "step1": "Långivaren granskar och bekräftar avtalet (vanligtvis inom 1–2 bankdagar).",
+      "step2": "Pengarna betalas ut till ditt konto.",
+      "step3": "Din första avi skickas inför den första betalningen."
+    },
+    "reminder": {
+      "title": "Påminnelse",
+      "body": "Detta är ett fiktivt exempel. Inget riktigt avtal har ingåtts, inga pengar betalas ut och ingen riktig BankID-signering har skett."
+    },
+    "restart": "Börja om demon"
+  },
+  "notFound": {
+    "title": "Sidan hittades inte",
+    "body": "Sidan du letar efter finns inte eller har flyttats."
+  },
+  "enums": {
+    "loanPurpose": {
+      "consolidate": "Samla lån och krediter",
+      "home_improvement": "Hemförbättring",
+      "vehicle": "Fordon",
+      "travel": "Resa",
+      "education": "Utbildning",
+      "other": "Annat"
+    },
+    "employmentStatus": {
+      "permanent": "Fast anställning",
+      "temporary": "Visstidsanställning",
+      "self_employed": "Egenföretagare",
+      "student": "Student",
+      "retired": "Pensionär",
+      "unemployed": "Arbetssökande"
+    },
+    "housingType": {
+      "own_house": "Villa / radhus",
+      "own_apartment": "Bostadsrätt",
+      "rental": "Hyresrätt",
+      "living_with_others": "Bor hos andra"
+    },
+    "applicationStatus": {
+      "draft": "Utkast",
+      "submitted": "Skickad",
+      "processing": "Behandlas",
+      "offers_ready": "Erbjudanden klara",
+      "offer_selected": "Erbjudande valt",
+      "signed": "Signerad",
+      "rejected": "Avslag"
+    }
+  }
+}
