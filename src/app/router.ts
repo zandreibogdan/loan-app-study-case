@@ -18,48 +18,48 @@ const routes: RouteRecordRaw[] = [
     path: '/',
     name: 'home',
     component: () => import('@/features/landing/LandingPage.vue'),
-    meta: { title: 'Jämför lån enkelt' },
+    meta: { title: 'Compare loans' },
   },
   {
     path: '/apply',
     name: 'apply',
     component: () => import('@/features/loan-application/LoanApplicationPage.vue'),
-    meta: { title: 'Ansök om lån' },
+    meta: { title: 'Apply for a loan' },
   },
   {
     path: '/dashboard',
     name: 'dashboard',
     component: () => import('@/features/dashboard/DashboardPage.vue'),
-    meta: { title: 'Mina sidor' },
+    meta: { title: 'My pages' },
   },
   {
     path: '/offers',
     name: 'offers',
     component: () => import('@/features/offer-comparison/OfferComparisonPage.vue'),
-    meta: { title: 'Jämför erbjudanden' },
+    meta: { title: 'Compare offers' },
   },
   {
     path: '/sign',
     name: 'sign',
     component: () => import('@/features/bankid-signing/BankIdSigningPage.vue'),
-    meta: { title: 'Signera med BankID' },
+    meta: { title: 'Sign with BankID' },
   },
   {
     path: '/confirmation',
     name: 'confirmation',
     component: () => import('@/features/confirmation/ConfirmationPage.vue'),
-    meta: { title: 'Bekräftelse' },
+    meta: { title: 'Confirmation' },
   },
   {
     path: '/:pathMatch(.*)*',
     name: 'not-found',
     component: () => import('@/features/landing/NotFoundPage.vue'),
-    meta: { title: 'Sidan hittades inte' },
+    meta: { title: 'Page not found' },
   },
 ];
 
 export const router = createRouter({
-  history: createWebHistory(),
+  history: createWebHistory(import.meta.env.BASE_URL),
   routes,
   scrollBehavior() {
     // Always start pages at the top; feels right for a linear application flow.
@@ -69,6 +69,6 @@ export const router = createRouter({
 
 // Keep the document title in sync for orientation and accessibility.
 router.afterEach((to) => {
-  const base = 'LånSmart';
+  const base = 'LoanSmart';
   document.title = to.meta.title ? `${to.meta.title} – ${base}` : base;
 });

@@ -6,6 +6,9 @@ import vue from '@vitejs/plugin-vue';
 // Vitest configuration is co-located with Vite so the app and tests share the
 // same module resolution (path aliases, plugins, etc.).
 export default defineConfig({
+  // GitHub Pages serves the site at /<repo-name>/, so the build output
+  // must use that base path for assets and the SPA fallback.
+  base: '/loan-app-study-case/',
   plugins: [vue()],
   resolve: {
     alias: {
