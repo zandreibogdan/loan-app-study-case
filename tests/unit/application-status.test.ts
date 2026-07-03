@@ -29,3 +29,5 @@ describe('application status state machine', () => {
     expect(() => transition('draft', 'signed')).toThrowError(/Otillåten statusövergång/);
   });
 });
+
+//test
